@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<meta charset="utf-8">
+<title>RHC tests</title>
+<pre id="out">running</pre>
+<script src="../app/Scheduler.js"></script>
+<script src="tests.js"></script>
+<script src="../app/Code.js"></script>
+<script>
+  glueTests();
+  var failed = results.filter(function (r) { return r.indexOf('FAIL') === 0; }).length;
+  document.getElementById('out').textContent =
+    results.join('\n') + '\n' + (results.length - failed) + ' passed, ' + failed + ' failed';
+</script>

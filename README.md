@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/35950482/README.md)
 # Recurring Household Chores (RHC)
 
 RHC sends you one email every morning (except Sunday) telling you which household chores to do today, which are coming in the next two chore days, and which are due before Saturday at 9:00 p.m.

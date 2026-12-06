@@ -20,15 +20,16 @@ Anyone who wants a gentle, regular rhythm for household upkeep. You do not need 
 
 ## Set up (about 2 hours, mostly filling in your chores)
 
-1. **Copy the template Sheet:** [TEMPLATE LINK GOES HERE]. Click it, then choose **Make a copy**. The script comes with the copy.
-2. **Fill in the Chores tab.** Put your email address in cell **B2** (only there). List up to 30 chores in rows 5 to 34, all five columns, no blanks:
+1. **Copy the template Sheet:** [RHC template Sheet](https://docs.google.com/spreadsheets/d/1-uL3RkvoSknAoAjrs71BIUER28_1TsO0353Lc1VXDzg/copy). Click it, then choose **Make a copy**. The script comes with the copy.
+2. **Fill in the Chores tab.** Put your email address in cell **B2** (only there). List 30 chores in rows 5 to 34, filling all five columns in every row:
    - **A, Chore:** name the action and the item, for example "Wipe kitchen countertops and backsplash".
    - **B, Recurrence:** times per month. 24 or more means every Monday to Saturday. 3 means once in each of three different weeks.
    - **C, Maximum time:** minutes.
    - **D, Complexity:** 1 to 5.
    - **E, Emotion:** pick one from the drop-down list.
-   `template/RHC-chores-example.xlsx` is a filled-in example. The example is a guide only.
-3. **Check it.** Reload the Sheet and use the **RHC** menu, then **Check my sheet**. The first time, Google asks you to approve the script for your own account. It may warn that the app is unverified, because it is your own script; read what it asks for and continue only if you are comfortable. The script asks to send mail and to read this one Sheet. It does not ask to read your mail.
+   The tool expects all 30 rows to be filled. If you have fewer chores, add real ones (a seasonal or once-a-month chore works) until the rows are full. Empty rows are left out of your chore email, which still arrives, but a short notice naming the empty rows is also sent each morning.
+   A filled-in example from one household is in this repository: `template/RHC-chores-example.xlsx`. Use it as a guide only.
+3. **Check it.** Reload the Sheet and use the **RHC** menu, then **Check my sheet**. The first time, Google asks you to approve the script for your own account. It may warn that the app is unverified, because this is a personal script rather than a published app. Read what it asks for and continue only if you are comfortable. It asks for access to this one Sheet (Google's wording covers editing as well as reading, although the script only reads the Sheet), to send email as you, and to run on a schedule. It does not ask to read your mail.
 4. **Send yourself a test:** **RHC**, then **Send test email**. It arrives with "[TEST]" in the subject. If it is not in your Inbox, look in All Mail and Spam.
 5. **Turn it on:** **RHC**, then **Turn on daily email**. The first email arrives the next chore day, between 5:00 and 5:30 a.m. in the Sheet's time zone (File, Settings, to change it).
 
@@ -62,7 +63,7 @@ Open `tests/tests.html` through a local web server (for example, run `python -m 
 
 ## How it was built
 
-Specification-driven: the author wrote the requirements and acceptance criteria first (HW 2 and `SPEC.md`), and Claude Code (Anthropic) wrote the code from them. The author reviewed and decided each rule, wrote the funny lines shown for each emotion, and ran the live Google tests. See the handoff document for the full AI disclosure.
+Specification-driven: the author wrote the requirements and acceptance criteria first (HW 2 and `SPEC.md`), and Claude Code (Anthropic) wrote the code from them. The author reviewed and decided each rule, wrote the funny lines shown for each emotion, and ran the live Google tests. The specification (`SPEC.md`) records which parts Claude drafted and which the author decided.
 
 ## Maintenance
 

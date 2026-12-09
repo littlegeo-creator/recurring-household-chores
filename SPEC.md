@@ -1,6 +1,6 @@
 # Recurring Household Chores (RHC): Specification
 
-**Author and owner:** Geoffrey Little | **Course:** AI 5300 Final Project | **Status:** Ready to build
+**Author and owner:** Geoffrey Little | **Course:** AI 5300 Final Project | **Status:** Built and Deployed
 
 **AI use:** Based on the author's HW 2 answers. Claude (Claude Code) organized this file, drafted wording, added items, recommended options and proposed rules, which the author reviewed and decided. ChatGPT gave input on the short emotion lines, which the author chose.
 
@@ -142,7 +142,7 @@ The chore week runs Monday through Saturday at 9:00 p.m. No chores are due on Su
 ## 11. Constraints, Deployment and Scope
 
 - **Platform:** Google Apps Script, a Google Sheet and Gmail, all in the user's own Google account.
-- **Schedule:** a daily time-based trigger set near 5:15 a.m. (Google allows 15 minutes either side) in the user's local time zone. It sends nothing on Sunday and runs with the user's computer off.
+- **Schedule:** a daily time-based trigger set near 5:15 a.m. (Google allows 15 minutes either side) in the Sheet's time zone, which the user sets to their own (File, Settings). It sends nothing on Sunday and runs with the user's computer off.
 - **Deployment:** a template Sheet with the script attached and an RHC menu (Check my sheet, Send test email, Turn on, Turn off). Code, instructions and the copy link are published on GitHub, with no real address.
 - **Out of scope:** a per-chore constraints column (money, time, help from neighbors), a possible later addition; changes to the sheet during the month; games, points or rewards; tracking a chore after it is assigned; people sharing a sheet or splitting chores; judging chore names; a separate phone app or web page.
-- **Estimated effort:** 17 to 26 hours, including chore data, spec, build, rebuild and retest, real-use testing, deployment, handoff and presentation.
+- **Estimated effort:** 30+ hours, including chore data, spec, build, rebuild and retest, real-use testing, deployment, handoff and presentation.
